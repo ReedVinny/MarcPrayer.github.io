@@ -50,12 +50,12 @@ const video = document.getElementById("introVideo");
 
 // Go to the next page when the video ends
 video.addEventListener("ended", () => {
-    window.location.href = "prayer.html";
+    window.location.href = "slideshow.html";
 });
 
 // Fallback in case the video doesn't fire the ended event
 setTimeout(() => {
-    window.location.href = "prayer.html";
+    window.location.href = "slideshow.html";
 }, 12000);
 </script>
 
